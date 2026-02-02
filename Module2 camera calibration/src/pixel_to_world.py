@@ -8,7 +8,7 @@ print("\n=== STEP 2: PIXEL → WORLD MEASUREMENT (MANUAL ROI) ===\n")
 # ------------------------------------
 
 IMAGE_PATH = "data/scene_photos/reference_object.jpg"
-DISTANCE_CM = 100.0
+DISTANCE_CM = 250.0
 
 REAL_WIDTH_CM = 27.7
 REAL_HEIGHT_CM = 55.0
